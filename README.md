@@ -29,8 +29,4 @@ Excel · PivotTables · slicers (shared across both pages) · PivotCharts and co
 - Review price promotion depth in E-commerce and Packaged Foods.
 - Rebuild Hair Care safety stock in the West and tighten packing to reduce damaged returns.
 
-## Screenshots
-![Commercial Overview](screenshots/dashboard-1-commercial-overview.png)
-![Profitability and Service](screenshots/dashboard-2-profitability-service.png)
-
 The Excel workbook (about 28 MB) is not stored in this repository. It is available on request.
